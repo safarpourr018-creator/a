@@ -3,12 +3,13 @@
   "id": "pilepicker",
   "version": "${version}",
   "name": "Pile Picker",
-  "description": "Waehle bei einem Item-Haufen am Boden, welches Item du zuerst aufhebst. Schaue auf den Haufen und tippe Schleichen (Shift), um das naechste Item auszuwaehlen.",
+  "description": "Mit der Taste K waehlst du, welche Items aus einem Haufen am Boden zuerst aufgehoben werden (z.B. Elytra zuerst).",
   "authors": ["Du"],
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.pilepicker.PilePicker"]
+    "main": ["com.pilepicker.PilePicker"],
+    "client": ["com.pilepicker.PilePickerClient"]
   },
   "depends": {
     "fabricloader": ">=0.18.0",
